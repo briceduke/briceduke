@@ -3,21 +3,17 @@ title: "Philosophy"
 menu: "about" # don't change
 layout: "information" # don't change
 
-bio: "I became an engineer to build things that make people safer, more prosperous, and more free.  Right now my work sits where manufacturing and finance meet, two of the things that drive me most.
+bio: "I try to live by two rules: follow God, and create more than you consume.
 <br><br>
-The conviction under all of it goes back to reading, as a kid, about how the United States out-built its enemies in the 1940s.  Plants that made cars in peacetime were turning out aircraft and tanks within months, and the war was decided as much on those lines as on any front.  The ability to design and build at scale is what turns intent into outcome.  A society that can do it at home keeps control of its timelines, its supply chains, and in the end its own future.  Manufacturing is the floor everything else stands on.
+The first is the reason for the second.  I believe we were put here to take care of what we've been given and to add to it, and somebody who only takes isn't much of a steward.  The second is a lot stricter than it sounds, because reading a great book, taking a course, and studying how something works all make me better, but none of them count.  What counts is whether I made something that day.  I also think people are just happier when they're making things, and that too much consuming makes anybody feel worse.
 <br><br>
-Defense is what keeps the people doing that work free to do it.  A credible, reliable ability to protect itself is what lets a country argue openly, work creatively, and live without fear, and the honest way to it is readiness, technology that holds up in the field, and principled conduct.
+The same rule decides what I'm willing to build.  I don't want to work on gambling, advertising, or anything else whose job is to get people to consume more.  Defense, for example, is a different case.  A lot of people are uneasy about it, and I think that is exactly why people with a conscience should be the ones doing it.
 <br><br>
-Finance is how a society turns stored effort into new capacity.  Moving resources to where they do the most good, pricing risk, and widening who gets to take part is what funds the next company, the next plant, the next idea, so I care about building infrastructure for it that's transparent and worth trusting.
+It's also why I care so much about manufacturing.  Designing something is a kind of creating, but nothing has really been created until somebody makes it, and manufacturing is where the rubber meets the road.  The same goes for countries: what a country can make decides what it can do.  The United States proved that in the 1940s, when plants that made cars in peacetime were turning out aircraft and tanks within months, and that output did as much to win the war as anything that happened on a front.  Everything else is downstream of it, including the things I was obsessed with as a kid, like moon bases and Dyson swarms.  Those are a long way off, and most of the work between here and there is on Earth, making better tools and better factories.
 <br><br>
-Law is what keeps power answerable so the rest can run.  Separation of powers, independent courts, and trial by jury put the rules above any single person.  Technology should make due process cheaper and clearer without watering it down.
+Software is how I learned to build.  I love it because you can build incredibly impactful things very quickly and can iterate unlike any other domain of engineering.  The downside of that speed is that it's easy to build things carelessly, and it bothers me when people don't care how something works or whether it should exist at all.  So I try to write as little code as possible, I want to know how everything works under the hood, and if I help build something, I help operate it.  That speed doesn't exist yet for physical things.  Almost nothing made of metal can be changed as quickly as code, and I think closing that gap is one of the most interesting problems there is.
 <br><br>
-Space extends all of it outward.  It pushes engineering and science to their limits, stretches what we can reach and sense, and opens resources on a scale that changes the math on scarcity.  It feeds back into the other four by adding reach, redundancy, and perspective.
-<br><br>
-These five are what I think hold up a free and capable society, and I happen to be building in and for the one I came from.  I like staying close to users and to hardware.  I value plain language and accountability: if I help build it, I help run it.  I treat security, performance, and craftsmanship as design constraints, decided up front.  And I want to keep learning past the code, into tools, shop practice, standards, electronics, whatever the work asks for.
-<br><br>
-I have no interest in picking just one of these.  Over a long horizon I want to work across as many as I can, often more than one at a time, and what I'm aiming at is bigger than any single role.  I'd rather build toward it and let the work speak than make promises I haven't earned yet.  If you're building something serious in any of these areas, I'd like to hear about it.
+I don't want to be all hat and no cattle, and by my own rule none of this counts until I've made something.  If you're building something serious, I'd like to hear about it.
 <br><br><br>
 - Brice Duke
 <br><br><br>
